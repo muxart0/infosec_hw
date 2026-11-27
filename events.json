@@ -1,0 +1,16 @@
+{
+  "events": [
+    {"timestamp": "2026-11-20T08:15:23", "signature": "MALWARE-CNC Win.Trojan.Generic"},
+    {"timestamp": "2026-11-20T08:17:45", "signature": "EXPLOIT-KIT Angler Landing Page"},
+    {"timestamp": "2026-11-20T08:20:11", "signature": "MALWARE-CNC Win.Trojan.Generic"},
+    {"timestamp": "2026-11-20T08:22:04", "signature": "SCAN Nmap Scripting Engine"},
+    {"timestamp": "2026-11-20T08:25:39", "signature": "POLICY-OTHER SSH Brute Force Attempt"},
+    {"timestamp": "2026-11-20T08:30:12", "signature": "MALWARE-CNC Win.Trojan.Generic"},
+    {"timestamp": "2026-11-20T08:31:50", "signature": "SCAN Nmap Scripting Engine"},
+    {"timestamp": "2026-11-20T08:35:00", "signature": "POLICY-OTHER SSH Brute Force Attempt"},
+    {"timestamp": "2026-11-20T08:40:18", "signature": "SQL-INJECTION Attempt Detected"},
+    {"timestamp": "2026-11-20T08:42:55", "signature": "POLICY-OTHER SSH Brute Force Attempt"},
+    {"timestamp": "2026-11-20T08:45:10", "signature": "MALWARE-CNC Win.Trojan.Generic"},
+    {"timestamp": "2026-11-20T08:50:29", "signature": "SCAN Nmap Scripting Engine"}
+  ]
+}
